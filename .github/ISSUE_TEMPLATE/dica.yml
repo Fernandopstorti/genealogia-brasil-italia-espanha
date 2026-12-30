@@ -1,0 +1,33 @@
+name: Fonte ou técnica nova
+description: Conte algo que ajuda outras famílias, sem dados da sua.
+body:
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que é e para que serve
+    validations:
+      required: true
+  - type: input
+    id: onde
+    attributes:
+      label: Onde vale
+      placeholder: País, região e período
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passo a passo
+    validations:
+      required: true
+  - type: textarea
+    id: engana
+    attributes:
+      label: Quando engana, e quando você testou
+  - type: checkboxes
+    id: privacidade
+    attributes:
+      label: Privacidade
+      options:
+        - label: Não há nome, código, link ou documento de família neste texto
+          required: true

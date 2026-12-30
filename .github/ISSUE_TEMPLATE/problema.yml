@@ -1,0 +1,16 @@
+name: Algo quebrou ou mudou
+description: Link fora do ar, cobertura diferente, ferramenta com erro.
+body:
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu, em que arquivo ou site, e em que data
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacidade
+    attributes:
+      label: Privacidade
+      options:
+        - label: Não há dado de família neste texto
+          required: true
